@@ -2,4 +2,6 @@
 
 # site
 
-Created in [T3 Code](https://t3.codes).
+My personal site and project portfolio: **https://hulkhongan300.github.io/site/**
+
+Static HTML and CSS served by GitHub Pages, with a demo page for [shamash](https://hulkhongan300.github.io/site/shamash/).
